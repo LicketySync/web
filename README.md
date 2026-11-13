@@ -1,4 +1,4 @@
-# Lickety-Sync — web
+# LicketySync — web
 
 The browser client, published with GitHub Pages at https://licketysync.app.
 licketysync.app is a separate domain and origin from the documentation site,
